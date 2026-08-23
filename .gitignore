@@ -1,0 +1,15 @@
+# Never commit credentials
+.env
+.env.*
+*.key
+*credentials*.json
+secrets*
+
+# n8n local data
+.n8n/
+node_modules/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
